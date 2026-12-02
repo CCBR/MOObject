@@ -92,15 +92,15 @@ moo <- multiOmicDataSet(
 )
 moo
 #> <MOObject::multiOmicDataSet>
-#>  @ sample_meta:'data.frame': 2 obs. of  2 variables:
+#>  @ sample_meta: 'data.frame':    2 obs. of  2 variables:
 #>  .. $ sample_id: chr  "s1" "s2"
 #>  .. $ group    : chr  "A" "B"
-#>  @ counts     :List of 1
+#>  @ counts     : List of 1
 #>  .. $ raw:'data.frame':  2 obs. of  3 variables:
 #>  ..  ..$ feature_id: chr [1:2] "gene1" "gene2"
 #>  ..  ..$ s1        : num [1:2] 10 20
 #>  ..  ..$ s2        : num [1:2] 15 25
-#>  @ annotation :'data.frame': 2 obs. of  2 variables:
+#>  @ annotation : 'data.frame':    2 obs. of  2 variables:
 #>  .. $ feature_id: chr  "gene1" "gene2"
 #>  .. $ ensembl_id: chr  "ENSG000001" "ENSG000002"
 #>  @ analyses   : list()
@@ -111,9 +111,9 @@ S7::S7_class(moo)
 #> @ validator  : function(self) {...}
 #> @ properties :
 #>  $ sample_meta: S3<data.frame>
-#>  $ counts     : <list>        
-#>  $ annotation : S3<data.frame>
-#>  $ analyses   : <list>        
+#>  $ counts: <list> = list()
+#>  $ annotation: S3<data.frame>
+#>  $ analyses: <list> = list()
 
 # validate the object
 S7::validate(moo)
